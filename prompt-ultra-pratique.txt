@@ -1,0 +1,33 @@
+Crée un article en français sur [THEME] avec un angle [ANGLE] pour [AUDIENCE].
+
+Je veux dans cet ordre :
+1) Titre + sous-titre
+2) Introduction courte et forte
+3) 6 axes détaillés et concrets
+4) Conclusion orientée action
+5) Modèle algorithmique (variables sur 100, indices, équations)
+6) Code Python robuste (validation, exemple, export JSON)
+7) Guide d'usage du code
+8) FAQ (8 questions)
+9) 12 flashcards (questions-réponses)
+10) Message WhatsApp d'annonce CTM
+
+Exigences de style :
+- français
+- phrases courtes
+- ton direct
+- exemples concrets
+- structure claire
+- pas de remplissage
+
+Exigences de contenu :
+- distinguer réel concret et réalité médiée
+- montrer bénéfices et risques du digital et de l'IA
+- intégrer gouvernance personnelle
+- relier pensée et production
+- intégrer DNOM et P-E-A-R si pertinent
+
+Contexte de publication :
+- cadre CTM / CLPrépas
+- livrable final publiable en blog
+- prévoir version HTML, DOCX et PDF
